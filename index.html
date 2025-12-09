@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Aprendendo .filter()</title>
+    </head>
+    <body>
+        <h1>Filtro de Produtos</h1>
+
+        <div>
+            <button onclick="mostrarTodos()">Todos</button>
+            <button onclick="mostrarBaratos()">Baratos (< R$ 20)</button>
+            <button onclick="mostrarBebidas()">Apenas Bebidas</button>
+        </div>
+
+        <div id="produtos"></div>
+
+        <script src="script.js"></script>
+
+        <style>
+        .produto {
+            display: inline-block;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 10px;
+            width: 200px;
+            border-radius: 5px;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+    </body>
+</html>
